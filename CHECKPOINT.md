@@ -1,4 +1,3 @@
-# CCK-001 / CP-001
-Status: foundation initialization; application not built or tested.
-Canonical repository: anthonyowen06011977-lgtm/index.html (public).
-Next: implement native Android starter using free SDK, local persistence and original sample content; establish repeatable local build and tests. No paid services or S-OS changes.
+# CCK-001 / CP-002
+2026-12-16. Native Android starter committed: Gradle configuration, manifest, original three-card feed, persistent position/bookmarks, and public GitHub Actions standard Linux debug APK build with SHA-256 artifact. No internet permission or paid runtime dependencies. Source head before checkpoint: da8d31b7ef3d05dccf36f3cdf6cc5ed63a2810e4. Local environment has Java 21 but no Gradle/Android SDK/adb; no local APK or device verification. CI workflow lookup: []
+Next: inspect CI build and repair failures; add pure Java card/provenance model with executable tests, then ingestion and SQLite. Current UI is a starter, not complete. No Codex run launched. Public repo: no secrets or private data. No additional spending authorized; use only free standard public-repository CI.
