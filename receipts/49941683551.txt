@@ -1,0 +1,4 @@
+build	Verify catalog and repeat clean build	2026-12-17T00:29:16.0083868Z PASS bound queries, bookmark, topic and 1000 six-card searches in 0.0050s on host SQLite 3.46.1
+build	Verify catalog and repeat clean build	2026-12-17T00:29:16.6549082Z PASS catalog, attribution, summaries, topics, deduplication, malformed records
+build	Verify catalog and repeat clean build	2026-12-17T00:29:27.1176754Z app/build/outputs/apk/debug/app-debug.apk: OK
+build	Verify catalog and repeat clean build	2026-12-17T00:29:27.1202839Z 032a89ea4094af5bcbcb075211c3434ac2a48b5f2d638fc0934474e8052e34a5  app/build/outputs/apk/debug/app-debug.apk

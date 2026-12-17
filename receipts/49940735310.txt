@@ -1,0 +1,4 @@
+build	Verify catalog and repeat clean build	2026-12-17T00:23:18.4938275Z PASS catalog, attribution, summaries, topics, deduplication, malformed records
+build	Verify catalog and repeat clean build	2026-12-17T00:23:28.9884186Z app/build/outputs/apk/debug/app-debug.apk: OK
+build	Verify catalog and repeat clean build	2026-12-17T00:23:28.9909459Z 70c95a51ef9fbea096a59dc64a1b63ccbe1d1b1b8fb9ce2fc7826ff24aca87f0  app/build/outputs/apk/debug/app-debug.apk
+build	Run offline Android flow	2026-12-17T00:28:14.8717641Z ERROR        | Unknown AVD name [reader], use -list-avds to see valid list.

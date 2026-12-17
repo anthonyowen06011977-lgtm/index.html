@@ -1,0 +1,10 @@
+build	Verify catalog and repeat clean build	2026-12-17T00:35:42.2595530Z PASS bound queries, bookmark, topic and 1000 six-card searches in 0.0071s on host SQLite 3.46.1
+build	Verify catalog and repeat clean build	2026-12-17T00:35:43.0401070Z PASS catalog, attribution, summaries, topics, deduplication, malformed records
+build	Verify catalog and repeat clean build	2026-12-17T00:35:55.4271301Z app/build/outputs/apk/debug/app-debug.apk: OK
+build	Verify catalog and repeat clean build	2026-12-17T00:35:55.4298263Z 182a5818991bc5345c343bd1ae8d58f4d36cc01562d9adf238541ab956ac2f56  app/build/outputs/apk/debug/app-debug.apk
+build	Run offline Android flow	2026-12-17T00:37:34.8131639Z Offline API 30
+build	Run offline Android flow	2026-12-17T00:37:34.8134226Z Status: ok
+build	Run offline Android flow	2026-12-17T00:37:34.8135588Z TotalTime: 1400
+build	Run offline Android flow	2026-12-17T00:37:34.8137538Z Status: ok
+build	Run offline Android flow	2026-12-17T00:37:34.8138931Z TotalTime: 739
+build	Run offline Android flow	2026-12-17T00:37:34.8140352Z PASS offline navigation, persistence, related, favorites, empty state, search
