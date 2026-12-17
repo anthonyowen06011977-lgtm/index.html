@@ -35,11 +35,12 @@ jobs:
           if grep -q android.permission.INTERNET permissions.txt; then exit 1; fi
       - name: Run offline Android flow
         run: |
-          export PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$PATH"
+          export PATH="$ANDROID_HOME/platform-tools:$ANDROID_HOME/cmdline-tools/latest/bin:$PATH"
           sudo chown "$USER" /dev/kvm
-          sdkmanager 'system-images;android-30;default;x86_64' 'emulator'
+          sdkmanager "platform-tools" 'system-images;android-30;default;x86_64' 'emulator'
           export ANDROID_AVD_HOME="$HOME/.android/avd"
           mkdir -p "$ANDROID_AVD_HOME"
+          adb start-server
           echo no | avdmanager create avd -n reader -k 'system-images;android-30;default;x86_64'
           export ANDROID_AVD_HOME="$(dirname "$(find "$HOME" -name reader.ini -print -quit)")"
           "$ANDROID_HOME/emulator/emulator" -list-avds | grep -x reader
